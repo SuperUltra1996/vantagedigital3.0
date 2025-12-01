@@ -4,12 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vantage Digital | Print, Web & Automation</title>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
     <style>
         :root {
             --primary: #0F172A; /* Navy */
             --accent: #3B82F6; /* Electric Blue */
-            --gold: #F59E0B; /* Gold for Premium */
-            --print: #10B981; /* Green for Print/Physical */
+            --gold: #F59E0B; /* Gold */
+            --print: #10B981; /* Green */
             --text: #F8FAFC;
             --gray: #94A3B8;
         }
@@ -26,27 +29,42 @@
         h1 { font-size: 3rem; margin-bottom: 20px; line-height: 1.1; }
         .sub { font-size: 1.25rem; color: var(--gray); max-width: 700px; margin: 0 auto 40px; }
         
+        /* Trust Bar */
+        .trust-bar { text-align: center; padding: 20px; background: #1E293B; border-radius: 10px; margin-bottom: 60px; }
+        .trust-text { color: var(--gray); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 15px; display: block; }
+        .tech-stack { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; color: white; font-size: 1.5rem; opacity: 0.7; }
+
         .section-header { text-align: center; margin-top: 80px; margin-bottom: 40px; }
         .badge { background: #1E293B; color: white; padding: 5px 15px; border-radius: 20px; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; font-weight: bold; border: 1px solid #334155; }
         
         .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; padding-bottom: 20px; }
         
-        .card { background: #1E293B; padding: 25px; border-radius: 10px; border: 1px solid #334155; transition: 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
+        .card { background: #1E293B; padding: 30px; border-radius: 10px; border: 1px solid #334155; transition: 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
         .card:hover { border-color: var(--accent); transform: translateY(-5px); }
+        .card i { font-size: 2rem; margin-bottom: 15px; }
         .card h3 { color: white; margin-top: 0; font-size: 1.4rem; }
         .price { font-size: 1.8rem; font-weight: bold; margin: 15px 0; display: block; color: var(--accent); }
         .desc { color: var(--gray); font-size: 0.9rem; margin-bottom: 20px; }
         .buy-btn { display: block; width: 100%; text-align: center; background: transparent; border: 1px solid var(--accent); color: var(--accent); padding: 10px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: 0.2s; }
         .buy-btn:hover { background: var(--accent); color: white; }
 
-        /* Color Overrides */
+        /* Icon Colors & Overrides */
+        .fa-print { color: var(--print); }
+        .fa-envelope-open-text { color: var(--print); }
+        .fa-paper-plane { color: var(--print); }
+        
+        .fa-map-location-dot { color: var(--accent); }
+        .fa-bullhorn { color: var(--accent); }
+
+        .fa-robot { color: var(--gold); }
+        .fa-comments { color: var(--gold); }
+
         .print-btn { border-color: var(--print); color: var(--print); }
         .print-btn:hover { background: var(--print); color: white; }
         .gold-btn { border-color: var(--gold); color: var(--gold); }
         .gold-btn:hover { background: var(--gold); color: white; }
 
         footer { text-align: center; padding: 40px; color: var(--gray); font-size: 0.9rem; border-top: 1px solid #1E293B; margin-top: 50px; }
-        @media (max-width: 768px) { h1 { font-size: 2.5rem; } }
     </style>
 </head>
 <body>
@@ -59,9 +77,19 @@
 
         <section class="hero">
             <h1>We Are Your <span style="color:var(--accent)">Growth Department.</span></h1>
-            <p class="sub">From <strong>Premium Print</strong> and <strong>Direct Mail</strong> to <strong>AI Automation</strong> and <strong>SEO</strong>. We handle everything your business needs to be seen and get paid.</p>
-            <a href="#print" class="btn">View All Services</a>
+            <p class="sub">From <strong>Premium Print</strong> and <strong>Direct Mail</strong> to <strong>AI Automation</strong> and <strong>SEO</strong>. We handle the systems so you can handle the business.</p>
+            <a href="#print" class="btn">View Services</a>
         </section>
+
+        <div class="trust-bar">
+            <span class="trust-text">Powering Systems With</span>
+            <div class="tech-stack">
+                <span><i class="fa-brands fa-google"></i> Google</span>
+                <span><i class="fa-brands fa-stripe"></i> Stripe</span>
+                <span><i class="fa-solid fa-bolt"></i> OpenAI</span>
+                <span><i class="fa-brands fa-meta"></i> Meta</span>
+            </div>
+        </div>
 
         <div id="print" class="section-header">
             <span class="badge" style="color: var(--print); border-color: var(--print);">Print & Direct Mail</span>
@@ -69,6 +97,7 @@
         </div>
         <div class="grid">
             <div class="card">
+                <i class="fa-solid fa-print"></i>
                 <div>
                     <h3>Deluxe Business Cards</h3>
                     <p class="desc">Design + Printing + Shipping included. 500 Premium Matte/Gloss cards. We handle the logistics.</p>
@@ -76,6 +105,7 @@
                 <div><span class="price" style="color:var(--print)">$149</span><a href="#" class="buy-btn print-btn">Order Package</a></div>
             </div>
             <div class="card">
+                <i class="fa-solid fa-envelope-open-text"></i>
                 <div>
                     <h3>Direct Mail / Postcards</h3>
                     <p class="desc">Target local neighborhoods. We design high-converting 6x9 postcards and ship them to you ready for mailing.</p>
@@ -83,6 +113,7 @@
                 <div><span class="price" style="color:var(--print)">$249</span><a href="#" class="buy-btn print-btn">Order Design + Print</a></div>
             </div>
             <div class="card">
+                <i class="fa-solid fa-paper-plane"></i>
                 <div>
                     <h3>Event Flyers & Brochures</h3>
                     <p class="desc">Professional Tri-Fold Brochures or Event Flyers. 250 copies designed, printed, and shipped.</p>
@@ -97,6 +128,7 @@
         </div>
         <div class="grid">
             <div class="card">
+                <i class="fa-solid fa-map-location-dot"></i>
                 <div>
                     <h3>Local SEO Boost</h3>
                     <p class="desc">Rank higher on Google Maps. We optimize your GMB profile, add citations, and fix your keywords.</p>
@@ -104,6 +136,7 @@
                 <div><span class="price">$397</span><a href="#" class="buy-btn">Start Ranking</a></div>
             </div>
             <div class="card">
+                <i class="fa-solid fa-bullhorn"></i>
                 <div>
                     <h3>Influencer Shoutout</h3>
                     <p class="desc">Get your product seen. We source niche micro-influencers to post about your brand.</p>
@@ -118,6 +151,7 @@
         </div>
         <div class="grid">
             <div class="card">
+                <i class="fa-solid fa-comments"></i>
                 <div>
                     <h3>Missed Call Text-Back</h3>
                     <p class="desc">The "Revenue Saver." Automatically texts leads when you miss a call so they don't call your competitor.</p>
@@ -125,6 +159,7 @@
                 <div><span class="price" style="color:var(--gold)">$497</span><a href="#" class="buy-btn gold-btn">Install System</a></div>
             </div>
             <div class="card">
+                <i class="fa-solid fa-robot"></i>
                 <div>
                     <h3>AI Web Chatbot</h3>
                     <p class="desc">A 24/7 Smart Agent for your website that answers FAQs and books appointments automatically.</p>
