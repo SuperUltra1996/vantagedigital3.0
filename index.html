@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vantage Digital | Print, Web & Automation</title>
+    <style>
+        :root {
+            --primary: #0F172A; /* Navy */
+            --accent: #3B82F6; /* Electric Blue */
+            --gold: #F59E0B; /* Gold for Premium */
+            --print: #10B981; /* Green for Print/Physical */
+            --text: #F8FAFC;
+            --gray: #94A3B8;
+        }
+        body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background-color: var(--primary); color: var(--text); line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        nav { padding: 20px 0; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1E293B; }
+        .logo { font-weight: 800; font-size: 1.5rem; letter-spacing: -1px; }
+        .logo span { color: var(--accent); }
+        .btn { background: var(--accent); color: white; padding: 10px 25px; text-decoration: none; border-radius: 5px; font-weight: 600; transition: 0.3s; }
+        .btn:hover { opacity: 0.9; transform: translateY(-2px); }
+
+        .hero { text-align: center; padding: 80px 20px; background: radial-gradient(circle at center, #1e293b 0%, #0F172A 70%); }
+        h1 { font-size: 3rem; margin-bottom: 20px; line-height: 1.1; }
+        .sub { font-size: 1.25rem; color: var(--gray); max-width: 700px; margin: 0 auto 40px; }
+        
+        .section-header { text-align: center; margin-top: 80px; margin-bottom: 40px; }
+        .badge { background: #1E293B; color: white; padding: 5px 15px; border-radius: 20px; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; font-weight: bold; border: 1px solid #334155; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; padding-bottom: 20px; }
+        
+        .card { background: #1E293B; padding: 25px; border-radius: 10px; border: 1px solid #334155; transition: 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
+        .card:hover { border-color: var(--accent); transform: translateY(-5px); }
+        .card h3 { color: white; margin-top: 0; font-size: 1.4rem; }
+        .price { font-size: 1.8rem; font-weight: bold; margin: 15px 0; display: block; color: var(--accent); }
+        .desc { color: var(--gray); font-size: 0.9rem; margin-bottom: 20px; }
+        .buy-btn { display: block; width: 100%; text-align: center; background: transparent; border: 1px solid var(--accent); color: var(--accent); padding: 10px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: 0.2s; }
+        .buy-btn:hover { background: var(--accent); color: white; }
+
+        /* Color Overrides */
+        .print-btn { border-color: var(--print); color: var(--print); }
+        .print-btn:hover { background: var(--print); color: white; }
+        .gold-btn { border-color: var(--gold); color: var(--gold); }
+        .gold-btn:hover { background: var(--gold); color: white; }
+
+        footer { text-align: center; padding: 40px; color: var(--gray); font-size: 0.9rem; border-top: 1px solid #1E293B; margin-top: 50px; }
+        @media (max-width: 768px) { h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <nav>
+            <div class="logo">VANTAGE<span>DIGITAL</span></div>
+            <a href="mailto:vantagedigital.hq@gmail.com" class="btn">Contact Us</a>
+        </nav>
+
+        <section class="hero">
+            <h1>We Are Your <span style="color:var(--accent)">Growth Department.</span></h1>
+            <p class="sub">From <strong>Premium Print</strong> and <strong>Direct Mail</strong> to <strong>AI Automation</strong> and <strong>SEO</strong>. We handle everything your business needs to be seen and get paid.</p>
+            <a href="#print" class="btn">View All Services</a>
+        </section>
+
+        <div id="print" class="section-header">
+            <span class="badge" style="color: var(--print); border-color: var(--print);">Print & Direct Mail</span>
+            <h2>Physical Marketing</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <h3>Deluxe Business Cards</h3>
+                    <p class="desc">Design + Printing + Shipping included. 500 Premium Matte/Gloss cards. We handle the logistics.</p>
+                </div>
+                <div><span class="price" style="color:var(--print)">$149</span><a href="#" class="buy-btn print-btn">Order Package</a></div>
+            </div>
+            <div class="card">
+                <div>
+                    <h3>Direct Mail / Postcards</h3>
+                    <p class="desc">Target local neighborhoods. We design high-converting 6x9 postcards and ship them to you ready for mailing.</p>
+                </div>
+                <div><span class="price" style="color:var(--print)">$249</span><a href="#" class="buy-btn print-btn">Order Design + Print</a></div>
+            </div>
+            <div class="card">
+                <div>
+                    <h3>Event Flyers & Brochures</h3>
+                    <p class="desc">Professional Tri-Fold Brochures or Event Flyers. 250 copies designed, printed, and shipped.</p>
+                </div>
+                <div><span class="price" style="color:var(--print)">$299</span><a href="#" class="buy-btn print-btn">Order Package</a></div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <span class="badge">Digital Marketing</span>
+            <h2>Traffic & Visibility</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <h3>Local SEO Boost</h3>
+                    <p class="desc">Rank higher on Google Maps. We optimize your GMB profile, add citations, and fix your keywords.</p>
+                </div>
+                <div><span class="price">$397</span><a href="#" class="buy-btn">Start Ranking</a></div>
+            </div>
+            <div class="card">
+                <div>
+                    <h3>Influencer Shoutout</h3>
+                    <p class="desc">Get your product seen. We source niche micro-influencers to post about your brand.</p>
+                </div>
+                <div><span class="price">$297</span><a href="#" class="buy-btn">Launch Campaign</a></div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <span class="badge" style="color: var(--gold); border-color: var(--gold);">AI Systems</span>
+            <h2>Automation Engines</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <h3>Missed Call Text-Back</h3>
+                    <p class="desc">The "Revenue Saver." Automatically texts leads when you miss a call so they don't call your competitor.</p>
+                </div>
+                <div><span class="price" style="color:var(--gold)">$497</span><a href="#" class="buy-btn gold-btn">Install System</a></div>
+            </div>
+            <div class="card">
+                <div>
+                    <h3>AI Web Chatbot</h3>
+                    <p class="desc">A 24/7 Smart Agent for your website that answers FAQs and books appointments automatically.</p>
+                </div>
+                <div><span class="price" style="color:var(--gold)">$597</span><a href="#" class="buy-btn gold-btn">Install System</a></div>
+            </div>
+        </div>
+
+        <footer>&copy; 2025 Vantage Digital. The All-In-One Agency.<br><a href="mailto:vantagedigital.hq@gmail.com" style="color:var(--gray)">vantagedigital.hq@gmail.com</a></footer>
+    </div>
+</body>
+</html>
